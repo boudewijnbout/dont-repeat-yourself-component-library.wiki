@@ -1,0 +1,1 @@
+Het integreren van dit project was nog makkelijker dan normaal. Ik gebruikte voor dit project namelijk een website genaamd Vercel. Deze website maakte het voor mij mogelijk om in 5 clicks mijn applicatie daadwerkelijk online te publiceren. Vercel werkt zelfs zo slim, dat mijn applicatie automatisch online word gezet als ik al push naar GitHub: Dit is simpelweg geweldig!
